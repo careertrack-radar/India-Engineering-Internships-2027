@@ -1,0 +1,31 @@
+name: Sync CareerTrack Opportunities
+
+on:
+  schedule:
+    - cron: "0 */6 * * *" # Runs every 6 hours (UTC)
+  workflow_dispatch:       # Lets you trigger a manual sync anytime
+
+permissions:
+  contents: write
+
+jobs:
+  update-readme:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Fetch feed and regenerate README
+        run: node scripts/update-readme.mjs
+
+      - name: Commit and push if changed
+        run: |
+          git config user.name "CareerTrack Bot"
+          git config user.email "bot@careertrack.site"
+          git add README.md
+          git diff --quiet && git diff --staged --quiet || (git commit -m "chore: sync live 2027 opportunities" && git push)
