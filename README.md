@@ -2,7 +2,7 @@
 
 > **Auto-updated every 6 hours** from [CareerTrack.site](https://www.careertrack.site) — Verified Indian engineering internships, PSU apprenticeships, IIT/DRDO/ISRO research fellowships, and early-career GET roles.
 >
-> **Last Sync:** 26 Dec 2026 IST • **Active Listings:** 132
+> **Last Sync:** 27 Dec 2026 IST • **Active Listings:** 132
 
 ### Quick Links
 - [Filter by Branch & CGPA Eligibility](https://www.careertrack.site/internships)
