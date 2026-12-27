@@ -2,7 +2,7 @@
 
 > **Auto-updated every 6 hours** from [CareerTrack.site](https://www.careertrack.site) — Verified Indian engineering internships, PSU apprenticeships, IIT/DRDO/ISRO research fellowships, and early-career GET roles.
 >
-> **Last Sync:** 27 Dec 2026 IST • **Active Listings:** 132
+> **Last Sync:** 28 Dec 2026 IST • **Active Listings:** 130
 
 ### Quick Links
 - [Filter by Branch & CGPA Eligibility](https://www.careertrack.site/internships)
@@ -12,7 +12,7 @@
 
 ---
 
-## Student Internships, Research Fellowships & Apprenticeships (99)
+## Student Internships, Research Fellowships & Apprenticeships (97)
 
 | Organization | Role | Branches | Stipend / Package | Location | Deadline | Link |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -20,7 +20,6 @@
 | **Fleet Management Limited** | Cadet Electro-Technical Officer (Marine Automation & Power Systems) | ECE, EE, EIE | ₹50,000 - ₹70,000 / month aboard vessel | Mumbai / Navi Mumbai / At Sea | 2026-12-30 | [Apply / Details](https://www.careertrack.site/internships/fleet-management-limited-cadet-electro-technical-officer-marine-automation-power-syst-1308b677) |
 | **ONGC (Oil and Natural Gas Corporation)** | Annual Student Internship & Apprentice Scheme | MECH, CIVIL, EE, CSE | ₹10,000–₹12,000/month (Trainee / Apprentice) | New Delhi, Mumbai | 2026-12-30 | [Apply / Details](https://www.careertrack.site/internships/ongc-oil-and-natural-gas-corporation-annual-student-internship-apprentice-scheme-89eee7ec) |
 | **A.P. Moller - Maersk** | Trainee Electro-Technical Officer (ETO Cadet - Global Fleet) | ECE, EE, EIE | ₹65,000 - ₹90,000 / month ($750 - $1100/mo aboard vessel) | Global / At Sea (Container Fleet) | 2026-12-31 | [Apply / Details](https://www.careertrack.site/internships/a-p-moller-maersk-trainee-electro-technical-officer-eto-cadet-global-fleet-69066134) |
-| **L&T** | Build India Trainee & Internship Scheme | CIVIL, MECH, EE | ₹13,400/month (M.Tech Sponsorship) | Mumbai, Chennai | 2026-12-31 | [Apply / Details](https://www.careertrack.site/internships/l-t-build-india-trainee-internship-scheme-03a150f6) |
 | **BARC** | Graduate Practical Research Training | ECE, EE, MECH, CSE | As per Official Portal | Mumbai | 2026-12-31 | [Apply / Details](https://www.careertrack.site/internships/barc-graduate-practical-research-training-eacac65b) |
 | **Bernhard Schulte Shipmanagement (BSM)** | Electro-Technical Cadet (Commercial Fleet & LNG Carriers) | ECE, EE, EIE | ₹50,000 - ₹75,000 / month aboard vessel | Mumbai / Kochi / At Sea | 2027-01-10 | [Apply / Details](https://www.careertrack.site/internships/bernhard-schulte-shipmanagement-bsm-electro-technical-cadet-commercial-fleet-lng-carriers-5cf19e16) |
 | **JNCASR (Bengaluru)** | Summer Research Fellowship Programme (SRFP 2027) — Engineering & Sciences | CSE, ECE, EE, MECH, CIVIL | ₹12,500/month + travel support | Bengaluru | 2027-01-15 | [Apply / Details](https://www.careertrack.site/internships/jncasr-bengaluru-summer-research-fellowship-programme-srfp-2027-engineering-s-29d83555) |
@@ -45,7 +44,7 @@
 | **IIT Roorkee** | SPARK Summer Internship | ALL | ₹10,000/month | Roorkee | 2027-03-15 | [Apply / Details](https://www.careertrack.site/internships/iit-roorkee-spark-summer-internship-807a7de9) |
 | **NIT Trichy** | Undergraduate Summer Internship Programme | CSE, ECE, EE, MECH, CIVIL | ₹5,000–₹10,000/month (Lab Dependent) | Tiruchirappalli | 2027-04-01 | [Apply / Details](https://www.careertrack.site/internships/nit-trichy-undergraduate-summer-internship-programme-dd309350) |
 | **NIT Rourkela** | Summer Research Internship Programme | CSE, ECE, EE, MECH, CIVIL | ₹5,000–₹10,000/month (Lab Dependent) | Rourkela | 2027-04-10 | [Apply / Details](https://www.careertrack.site/internships/nit-rourkela-summer-research-internship-programme-ff663f22) |
-| **BPCL (Bharat Petroleum)** | BPCL Graduate Apprentice (Chemical & Process) 2027 | CHEM, MECH, EE, EIE | ₹15,000–₹18,000/month | Mumbai, Kochi | Rolling | [Apply / Details](https://www.careertrack.site/internships/bpcl-bharat-petroleum-bpcl-graduate-apprentice-chemical-process-2027-cc003e0a) |
+| **BHEL** | BHEL NATS Graduate Apprentice & Engineer Trainee 2027 | MECH, EE, ECE, CIVIL, CHEM, METALLURGY | ₹12,000–₹15,000/month | Pan-India | Rolling | [Apply / Details](https://www.careertrack.site/internships/bhel-bhel-nats-graduate-apprentice-engineer-trainee-2027-513df649) |
 | **Agnikul Cosmos** | Rocket Propulsion & Aerospace Structures Intern 2027 | AERO, MECH, ECE | ₹15,000–₹25,000/month | Chennai | Rolling | [Apply / Details](https://www.careertrack.site/internships/agnikul-cosmos-rocket-propulsion-aerospace-structures-intern-2027-97beaeb0) |
 | **STMicroelectronics India** | VLSI Design & Embedded Firmware Intern 2027 | ECE, EE, CSE | ₹35,000–₹50,000/month | Noida, Bengaluru | Rolling | [Apply / Details](https://www.careertrack.site/internships/stmicroelectronics-india-vlsi-design-embedded-firmware-intern-2027-950262f0) |
 | **BEL (Bharat Electronics Limited)** | BEL NATS Graduate Apprentice Trainee 2027 | ECE, EE, MECH, CSE, CIVIL | ₹17,500/month | Bengaluru, New Delhi | Rolling | [Apply / Details](https://www.careertrack.site/internships/bel-bharat-electronics-limited-bel-nats-graduate-apprentice-trainee-2027-53e1353e) |
@@ -58,7 +57,7 @@
 | **Tata Steel** | Metallurgy, Chemical & Plant Engineering Intern 2027 | METALLURGY, MECH, EE, CHEM | ₹25,000/month | Jamshedpur | Rolling | [Apply / Details](https://www.careertrack.site/internships/tata-steel-metallurgy-chemical-plant-engineering-intern-2027-2901f78b) |
 | **Bosch India** | Automotive Embedded & Hardware Intern 2027 | ECE, EE, MECH, EIE | ₹25,000–₹35,000/month | Bengaluru, Pune | Rolling | [Apply / Details](https://www.careertrack.site/internships/bosch-india-automotive-embedded-hardware-intern-2027-a78fbbc9) |
 | **IOCL (Indian Oil)** | IOCL Graduate Apprentice (Chemical & Mechanical) 2027 | CHEM, MECH, EE, EIE, CIVIL | ₹12,000–₹15,000/month | Pan-India | Rolling | [Apply / Details](https://www.careertrack.site/internships/iocl-indian-oil-iocl-graduate-apprentice-chemical-mechanical-2027-65f3e6c8) |
-| **BHEL** | BHEL NATS Graduate Apprentice & Engineer Trainee 2027 | MECH, EE, ECE, CIVIL, CHEM, METALLURGY | ₹12,000–₹15,000/month | Pan-India | Rolling | [Apply / Details](https://www.careertrack.site/internships/bhel-bhel-nats-graduate-apprentice-engineer-trainee-2027-513df649) |
+| **BPCL (Bharat Petroleum)** | BPCL Graduate Apprentice (Chemical & Process) 2027 | CHEM, MECH, EE, EIE | ₹15,000–₹18,000/month | Mumbai, Kochi | Rolling | [Apply / Details](https://www.careertrack.site/internships/bpcl-bharat-petroleum-bpcl-graduate-apprentice-chemical-process-2027-cc003e0a) |
 | **DMRC (Delhi Metro Rail)** | Civil & Metro Rail Engineering Trainee 2027 | CIVIL, EE, ECE | ₹20,000–₹30,000/month | New Delhi | Rolling | [Apply / Details](https://www.careertrack.site/internships/dmrc-delhi-metro-rail-civil-metro-rail-engineering-trainee-2027-adf05a9a) |
 | **IISc Bangalore** | IISc Bangalore Summer Research Fellowship & Internships 2027 | CSE, ECE, EE, MECH, CHEM, AERO, METALLURGY | ₹10,000–₹12,500/month | Bengaluru | Rolling | [Apply / Details](https://www.careertrack.site/internships/iisc-bangalore-iisc-bangalore-summer-research-fellowship-internships-2027-0f5278e1) |
 | **IIIT Delhi** | IIIT Delhi Summer Research Internship 2027 | CSE, ECE | ₹10,000/month | New Delhi | Rolling | [Apply / Details](https://www.careertrack.site/internships/iiit-delhi-iiit-delhi-summer-research-internship-2027-eb82dbd4) |
@@ -67,7 +66,6 @@
 | **Synopsys India** | EDA & ASIC Verification Intern 2027 | ECE, CSE, EE | ₹40,000–₹55,000/month | Bengaluru, Hyderabad, Noida | Rolling | [Apply / Details](https://www.careertrack.site/internships/synopsys-india-eda-asic-verification-intern-2027-1a129f9e) |
 | **IIT Guwahati** | IIT Guwahati Summer Research Internship 2027 | CSE, ECE, EE, MECH, CIVIL, CHEM | ₹8,000–₹10,000/month | Guwahati | Rolling | [Apply / Details](https://www.careertrack.site/internships/iit-guwahati-iit-guwahati-summer-research-internship-2027-ee728a0b) |
 | **Skyroot Aerospace** | Propulsion, Structures & Avionics Intern 2027 | AERO, MECH, ECE, EIE | ₹20,000–₹30,000/month | Hyderabad | Rolling | [Apply / Details](https://www.careertrack.site/internships/skyroot-aerospace-propulsion-structures-avionics-intern-2027-8f4c1224) |
-| **Texas Instruments India** | Analog / Digital / Embedded Systems Intern 2027 | ECE, EE, EIE | ₹55,000–₹75,000/month | Bengaluru | Rolling | [Apply / Details](https://www.careertrack.site/internships/texas-instruments-india-analog-digital-embedded-systems-intern-2027-2ab3e4a7) |
 | **Cadence** | Verification & EDA R&D Intern 2027 | ECE, CSE | ₹40,000–₹55,000/month | Noida, Bengaluru, Pune | Rolling | [Apply / Details](https://www.careertrack.site/internships/cadence-verification-eda-r-d-intern-2027-d3bd369c) |
 | **ECIL (Electronics Corporation of India)** | ECIL Graduate Engineer Apprentice 2027 | ECE, EE, EIE, CSE | ₹12,000–₹15,000/month | Hyderabad | Rolling | [Apply / Details](https://www.careertrack.site/internships/ecil-electronics-corporation-of-india-ecil-graduate-engineer-apprentice-2027-c0a3c310) |
 | **IIT Madras** | IIT Madras Summer Fellowship Programme (SFP 2027) | CSE, ECE, EE, MECH, CIVIL, CHEM, AERO, METALLURGY | ₹6,000–₹10,000/month | Chennai | Rolling | [Apply / Details](https://www.careertrack.site/internships/iit-madras-iit-madras-summer-fellowship-programme-sfp-2027-1e750b42) |
