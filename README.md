@@ -2,7 +2,7 @@
 
 > **Auto-updated every 6 hours** from [CareerTrack.site](https://www.careertrack.site) — Verified Indian engineering internships, PSU apprenticeships, IIT/DRDO/ISRO research fellowships, and early-career GET roles.
 >
-> **Last Sync:** 30 Dec 2026 IST • **Active Listings:** 137
+> **Last Sync:** 31 Dec 2026 IST • **Active Listings:** 139
 
 ### Quick Links
 - [Filter by Branch & CGPA Eligibility](https://www.careertrack.site/internships)
@@ -44,8 +44,6 @@
 | **NIT Trichy** | Undergraduate Summer Internship Programme | CSE, ECE, EE, MECH, CIVIL | ₹5,000–₹10,000/month (Lab Dependent) | Tiruchirappalli | 2027-04-01 | [Apply / Details](https://www.careertrack.site/internships/nit-trichy-undergraduate-summer-internship-programme-dd309350) |
 | **NIT Rourkela** | Summer Research Internship Programme | CSE, ECE, EE, MECH, CIVIL | ₹5,000–₹10,000/month (Lab Dependent) | Rourkela | 2027-04-10 | [Apply / Details](https://www.careertrack.site/internships/nit-rourkela-summer-research-internship-programme-ff663f22) |
 | **Zscaler** | Threat Researcher | ALL | As per Official Portal | Bangalore, IND | Rolling | [Apply / Details](https://www.careertrack.site/internships/zscaler-threat-researcher-4e8c0857) |
-| **Intel** | Silicon & VLSI Hardware Engineering Intern 2027 | ECE, EE, CSE | ₹45,000–₹65,000/month | Bengaluru, Hyderabad | Rolling | [Apply / Details](https://www.careertrack.site/internships/intel-silicon-vlsi-hardware-engineering-intern-2027-4f11c4a9) |
-| **AMD** | RTL Design & SoC Verification Intern 2027 | ECE, EE, CSE | ₹45,000–₹65,000/month | Bengaluru, Hyderabad | Rolling | [Apply / Details](https://www.careertrack.site/internships/amd-rtl-design-soc-verification-intern-2027-22150fa4) |
 | **IIT Bombay** | IIT Bombay FOSSEE & Summer Research Internship 2027 | CSE, ECE, EE, MECH, CIVIL, CHEM, AERO | ₹10,000–₹15,000/month | Mumbai | Rolling | [Apply / Details](https://www.careertrack.site/internships/iit-bombay-iit-bombay-fossee-summer-research-internship-2027-d3fbc950) |
 | **CSIR (Council of Scientific & Industrial Research)** | CSIR Summer Research Training Programme (CSIR-SRTP 2027) | CHEM, METALLURGY, ECE, MECH, CSE | ₹10,000/month | Pan-India | Rolling | [Apply / Details](https://www.careertrack.site/internships/csir-council-of-scientific-industrial-research-csir-summer-research-training-programme-csir-srtp-2027-7647d9be) |
 | **Siemens India** | Industrial Automation & Embedded Intern 2027 | EE, ECE, EIE, MECH | ₹20,000–₹35,000/month | Bengaluru, Pune, Mumbai | Rolling | [Apply / Details](https://www.careertrack.site/internships/siemens-india-industrial-automation-embedded-intern-2027-125661cd) |
@@ -68,9 +66,11 @@
 | **IIT Madras** | IIT Madras Summer Fellowship Programme (SFP 2027) | CSE, ECE, EE, MECH, CIVIL, CHEM, AERO, METALLURGY | ₹6,000–₹10,000/month | Chennai | Rolling | [Apply / Details](https://www.careertrack.site/internships/iit-madras-iit-madras-summer-fellowship-programme-sfp-2027-1e750b42) |
 | **Synopsys India** | EDA & ASIC Verification Intern 2027 | ECE, CSE, EE | ₹40,000–₹55,000/month | Bengaluru, Hyderabad, Noida | Rolling | [Apply / Details](https://www.careertrack.site/internships/synopsys-india-eda-asic-verification-intern-2027-1a129f9e) |
 | **Bosch India** | Automotive Embedded & Hardware Intern 2027 | ECE, EE, MECH, EIE | ₹25,000–₹35,000/month | Bengaluru, Pune | Rolling | [Apply / Details](https://www.careertrack.site/internships/bosch-india-automotive-embedded-hardware-intern-2027-a78fbbc9) |
-| **IOCL (Indian Oil)** | IOCL Graduate Apprentice (Chemical & Mechanical) 2027 | CHEM, MECH, EE, EIE, CIVIL | ₹12,000–₹15,000/month | Pan-India | Rolling | [Apply / Details](https://www.careertrack.site/internships/iocl-indian-oil-iocl-graduate-apprentice-chemical-mechanical-2027-65f3e6c8) |
-| **Tata Steel** | Metallurgy, Chemical & Plant Engineering Intern 2027 | METALLURGY, MECH, EE, CHEM | ₹25,000/month | Jamshedpur | Rolling | [Apply / Details](https://www.careertrack.site/internships/tata-steel-metallurgy-chemical-plant-engineering-intern-2027-2901f78b) |
 | **IIT Kharagpur** | IIT Kharagpur Summer Research & Project Internship 2027 | CSE, ECE, EE, MECH, CIVIL, CHEM, AERO, METALLURGY, MARINE | ₹8,000–₹12,000/month | Kharagpur | Rolling | [Apply / Details](https://www.careertrack.site/internships/iit-kharagpur-iit-kharagpur-summer-research-project-internship-2027-f928a1d8) |
+| **Tata Steel** | Metallurgy, Chemical & Plant Engineering Intern 2027 | METALLURGY, MECH, EE, CHEM | ₹25,000/month | Jamshedpur | Rolling | [Apply / Details](https://www.careertrack.site/internships/tata-steel-metallurgy-chemical-plant-engineering-intern-2027-2901f78b) |
+| **IOCL (Indian Oil)** | IOCL Graduate Apprentice (Chemical & Mechanical) 2027 | CHEM, MECH, EE, EIE, CIVIL | ₹12,000–₹15,000/month | Pan-India | Rolling | [Apply / Details](https://www.careertrack.site/internships/iocl-indian-oil-iocl-graduate-apprentice-chemical-mechanical-2027-65f3e6c8) |
+| **Intel** | Silicon & VLSI Hardware Engineering Intern 2027 | ECE, EE, CSE | ₹45,000–₹65,000/month | Bengaluru, Hyderabad | Rolling | [Apply / Details](https://www.careertrack.site/internships/intel-silicon-vlsi-hardware-engineering-intern-2027-4f11c4a9) |
+| **AMD** | RTL Design & SoC Verification Intern 2027 | ECE, EE, CSE | ₹45,000–₹65,000/month | Bengaluru, Hyderabad | Rolling | [Apply / Details](https://www.careertrack.site/internships/amd-rtl-design-soc-verification-intern-2027-22150fa4) |
 | **ISRO** | Student Internship / Project Trainee (Centre-wise: IIRS, SAC, VSSC) 2027 | ECE, CSE, EE, MECH | Unpaid (standard ISRO policy) | Pan-India | Rolling | [Apply / Details](https://www.careertrack.site/internships/isro-student-internship-project-trainee-centre-wise-iirs-sac-vssc-64277a0b) |
 | **NIELIT / MeitY** | Electronics, VLSI, IoT, Cybersecurity & IT Internship | ECE, CSE, EE | Unpaid / Varies by centre | Pan-India | Rolling | [Apply / Details](https://www.careertrack.site/internships/nielit-meity-electronics-vlsi-iot-cybersecurity-it-internship-df234dd2) |
 | **MLH Fellowship** | Software Engineering / Open Source / Site Reliability Fellow 2027 | CSE, ECE, EE | Educational stipend in select tracks | Remote | Rolling | [Apply / Details](https://www.careertrack.site/internships/mlh-fellowship-software-engineering-open-source-site-reliability-fellow-202-75c62f90) |
@@ -115,18 +115,20 @@
 
 ---
 
-## Early-Career & Graduate Engineer Trainee (GET) Roles (41)
+## Early-Career & Graduate Engineer Trainee (GET) Roles (43)
 
 | Organization | Role | Branches | Stipend / Package | Location | Deadline | Link |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Zscaler** | Customer Support Associate I | ALL | As per Official Portal | Bangalore, IND; Mohali, IND | Rolling | [Apply / Details](https://www.careertrack.site/jobs/zscaler-customer-support-associate-i-bab2d4a5) |
-| **Figma** | Product Support Specialist (Bengaluru, India) | ALL | As per Official Portal | Bengaluru, India | Rolling | [Apply / Details](https://www.careertrack.site/jobs/figma-product-support-specialist-bengaluru-india-0ef48f48) |
+| **Razorpay** | Associate, Performance Marketing | ALL | As per Official Portal | Bengaluru | Rolling | [Apply / Details](https://www.careertrack.site/jobs/razorpay-associate-performance-marketing-62d30945) |
+| **Zscaler** | Implementation Engineer, SecOps (Exposure Management) | CSE | As per Official Portal | Bangalore, IND | Rolling | [Apply / Details](https://www.careertrack.site/jobs/zscaler-implementation-engineer-secops-exposure-management-931133e9) |
 | **Razorpay** | Analyst, Financial Operations | ALL | As per Official Portal | Bengaluru | Rolling | [Apply / Details](https://www.careertrack.site/jobs/razorpay-analyst-financial-operations-474d75c1) |
 | **InMobi** | Practice Counsel | ALL | As per Official Portal | Bangalore | Rolling | [Apply / Details](https://www.careertrack.site/jobs/inmobi-practice-counsel-793f954c) |
 | **Zscaler** | Global Escalation Specialist - ZTB & ZTC | ALL | As per Official Portal | Bangalore, IND; Mohali, IND | Rolling | [Apply / Details](https://www.careertrack.site/jobs/zscaler-global-escalation-specialist-ztb-ztc-eed23353) |
 | **Zscaler** | Professional Services Consultant | CSE | As per Official Portal | Bangalore, IND; Mohali, IND | Rolling | [Apply / Details](https://www.careertrack.site/jobs/zscaler-professional-services-consultant-43eae465) |
 | **InMobi** | Consultant- Global Business Operations | ALL | As per Official Portal | Bangalore | Rolling | [Apply / Details](https://www.careertrack.site/jobs/inmobi-consultant-global-business-operations-1502fce8) |
+| **Zscaler** | Customer Support Associate I | ALL | As per Official Portal | Bangalore, IND; Mohali, IND | Rolling | [Apply / Details](https://www.careertrack.site/jobs/zscaler-customer-support-associate-i-bab2d4a5) |
 | **Razorpay** | Communication Designer | ALL | As per Official Portal | Bengaluru | Rolling | [Apply / Details](https://www.careertrack.site/jobs/razorpay-communication-designer-1d0bbed3) |
+| **Figma** | Product Support Specialist (Bengaluru, India) | ALL | As per Official Portal | Bengaluru, India | Rolling | [Apply / Details](https://www.careertrack.site/jobs/figma-product-support-specialist-bengaluru-india-0ef48f48) |
 | **PowerGrid (PGCIL)** | PowerGrid Executive Trainee & NATS Apprentice 2027 | EE, ECE, CIVIL, CSE | ₹12+ LPA | Pan-India | Rolling | [Apply / Details](https://www.careertrack.site/jobs/powergrid-pgcil-powergrid-executive-trainee-nats-apprentice-2027-c2f28585) |
 | **SAIL (Steel Authority of India)** | SAIL Management Trainee (Technical — Metallurgy/Mech/Chem) 2027 | METALLURGY, MECH, EE, CHEM, CIVIL | ₹10–13 LPA | Pan-India | Rolling | [Apply / Details](https://www.careertrack.site/jobs/sail-steel-authority-of-india-sail-management-trainee-technical-metallurgy-mech-chem-2027-0ec436a6) |
 | **Texas Instruments India** | Graduate Engineer Trainee (Analog / Embedded GET 2027) | ECE, EE, EIE | ₹18–24 LPA | Bengaluru | Rolling | [Apply / Details](https://www.careertrack.site/jobs/texas-instruments-india-graduate-engineer-trainee-analog-embedded-get-2027-ed83fd70) |
